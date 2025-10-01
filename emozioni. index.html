@@ -1,0 +1,242 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    span.s1 {font: 12.0px 'Apple Color Emoji'}
+    span.s2 {font: 12.0px 'Lucida Grande'}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="it"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width,initial-scale=1" /&gt;</p>
+<p class="p1">&lt;title&gt;Emozioni in Tirocinio — Librogame Interattivo&lt;/title&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>:root{--bg:#f7f7fb;--card:#fff;--muted:#666;--accent:#6b8cff;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; background:linear-gradient(180deg,#eef2ff, #f7f7fb); margin:0;padding:24px; color:#222;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.wrap{max-width:900px;margin:0 auto;background:var(--card);border-radius:12px;padding:28px;box-shadow:0 8px 30px rgba(40,40,90,0.08);}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>h1{margin:0 0 6px;font-size:22px;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>p.lead{margin:4px 0 18px;color:var(--muted);}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#text{white-space:pre-wrap;font-size:16px;line-height:1.5;margin-bottom:18px;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.choices{display:flex;flex-direction:column;gap:10px;margin-bottom:16px;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>button.choice{background:#fff;border:2px solid #e6e9ff;padding:12px 14px;border-radius:10px;text-align:left;cursor:pointer;font-size:15px;transition:transform .12s ease, box-shadow .12s;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>button.choice:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(80,90,170,0.06);}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:12px;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn{background:transparent;border:none;color:var(--accent);cursor:pointer;font-weight:600;padding:6px 8px;border-radius:8px;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.small{font-size:13px;color:var(--muted);}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.history{background:#fbfcff;border:1px dashed #e6e9ff;padding:10px;border-radius:8px;font-size:14px;max-height:160px;overflow:auto;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>footer{margin-top:18px;color:var(--muted);font-size:13px;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.center{display:flex;gap:8px;align-items:center;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.restart{background:#fff;border:1px solid #ffdede;padding:8px 10px;border-radius:9px;color:#c04b4b;font-weight:600;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@media (min-width:720px){ .choices{flex-direction:column;} }</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1">&lt;div class="wrap" role="application" aria-label="Librogame Emozioni in Tirocinio"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="topbar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h1&gt;Emozioni in Tirocinio&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="small"&gt;Il Librogame Universitario — Interattivo&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button id="restart" class="restart" title="Ricominicia da capo"&gt;<span class="s1">🔄</span> Reinizia&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p class="lead"&gt;Segui la storia e scegli le opzioni per scoprire diversi finali. Non esiste percorso “giusto”.&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div id="text" aria-live="polite"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="choices" id="choices" role="list"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="meta"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="small"&gt;Nodo: &lt;span id="nodeId"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="small"&gt;Passi: &lt;span id="steps"&gt;0&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="flex:1"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button id="undo" class="btn small"&gt;<span class="s1">↩️</span> Annulla ultima&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button id="toggleHistory" class="btn small"&gt;<span class="s1">🕘</span> Mostra cronologia&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div id="historyPanel" class="history" hidden&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>Puoi salvare questa pagina (File <span class="s2">→</span> Salva con nome) per riaprirla offline. Creato automaticamente dal tuo assistente.</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/footer&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">// Dati della storia</p>
+<p class="p1">const NODES = {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"start": {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"text": "Sei al quarto anno di Scienze della Formazione Primaria. Hai appena ricevuto il calendario del tirocinio, le consegne del diario e quell’email piena di sigle incomprensibili. Ti svegli presto, emozionatissimo. Zaino pronto: quaderno, penna, badge… e un pacco di biscotti infilato di nascosto per sopravvivere alla ricreazione. Arrivi a scuola: la tutor ti accoglie con un sorriso rassicurante. Cosa fai?",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"choices": [</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Ti butti subito nell’azione e proponi di aiutare con l’appello. ","to":"2A"},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Preferisci osservare in silenzio, sperando di non sbagliare. ","to":"2B"}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>]</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"2A": {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"text":"La tutor ti coinvolge subito. I bambini ti guardano incuriositi. Durante la ricreazione, uno ti prende per mano: “Maestra, giochi con me?”",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"choices":[</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Accetti con entusiasmo. ","to":"3A"},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Ti senti sopraffatto: e se non so giocare bene? ","to":"3B"}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>]</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"2B": {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"text":"Osservi per ore. Prendi appunti. La tutor si gira verso di te: “Allora, hai domande?”",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"choices":[</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Chiedi chiarimenti sulle consegne del diario. ","to":"3C"},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Proponi di progettare un’attività per domani. ","to":"3A"}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>]</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"3A": {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"text":"Hai deciso di progettare un’attività sull’autunno: foglie secche, colori caldi, poesia. La tutor: “Bene, ma ricorda: deve avere obiettivi didattici precisi.”",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"choices":[</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Ti blocchi. ","to":"4A"},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Ti confronti con i compagni di corso. ","to":"4B"}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>]</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"3B": {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"text":"Hai mille dubbi e la tutor ti chiede di presentare la tua attività davanti al team docenti. Il cuore ti batte forte.",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"choices":[</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Rifiuti: “Non mi sento pronto.” ","to":"4A"},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Accetti con coraggio. ","to":"4D"}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>]</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"3C": {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"text":"Il diario di bordo ti tormenta: dopo ore la tutor commenta: “Manca il collegamento con Vygotskij.”",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"choices":[</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Ti arrabbi. ","to":"4C"},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Cerchi un esempio concreto da inserire. ","to":"4B"}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>]</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"4A": {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"text":"Ti svegli alle 3 di notte pensando alla progettazione. Hai vissuto il tirocinio con ansia, ma almeno hai imparato a darle un nome.",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"choices":[</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Eviti di parlarne con la tutor. ","to":"end_anxiety"},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Affronti la paura e chiedi supporto. ","to":"4D"}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>]</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"4B": {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"text":"Hai superato gli ostacoli. I bambini ti abbracciano. La tutor ti dice: “Brava, hai fatto un ottimo lavoro.”",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"choices":[</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Scrivi una riflessione finale piena di entusiasmo. ","to":"end_joy"},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Hai ancora dubbi sulla valutazione finale. ","to":"4D"}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>]</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"4C": {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"text":"Ti senti frustrato: schede, appunti, diario… ma un bambino ti dice: “Mi piace quando ci sei tu.”",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"choices":[</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Rifletti sul senso profondo del tuo ruolo. ","to":"4B"},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Ignori il commento: sei troppo stanco. ","to":"end_anger"}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>]</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"4D": {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"text":"È il giorno del colloquio triangolare: tutor, docente universitario e tu. Domanda: “Cosa hai imparato?”",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"choices":[</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Racconti delle emozioni vissute e delle scelte fatte. ","to":"end_fear_success"},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{"text":"Ti blocchi. ","to":"end_fear_block"}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>]</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Finali</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"end_anxiety": {"text":"Fine: Hai vissuto il tirocinio con ansia, ma almeno hai imparato a darle un nome.","choices":[]},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"end_joy": {"text":"Fine: Hai vissuto il tirocinio con gioia e consapevolezza.","choices":[]},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"end_anger": {"text":"Fine: Hai vissuto il tirocinio con rabbia, ma hai scoperto cosa ti manda fuori dai gangheri.","choices":[]},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"end_fear_success": {"text":"Fine: Hai affrontato la paura e ne sei uscito più forte.","choices":[]},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>"end_fear_block": {"text":"Fine: Hai vissuto il tirocinio con paura, ma hai scoperto che ogni emozione fa parte del viaggio.","choices":[]}</p>
+<p class="p1">};</p>
+<p class="p2"><br></p>
+<p class="p1">let state = { node: 'start', steps: 0, history: [] };</p>
+<p class="p2"><br></p>
+<p class="p1">const textEl = document.getElementById('text');</p>
+<p class="p1">const choicesEl = document.getElementById('choices');</p>
+<p class="p1">const nodeIdEl = document.getElementById('nodeId');</p>
+<p class="p1">const stepsEl = document.getElementById('steps');</p>
+<p class="p1">const historyPanel = document.getElementById('historyPanel');</p>
+<p class="p2"><br></p>
+<p class="p1">function render() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const node = NODES[state.node];</p>
+<p class="p1"><span class="Apple-converted-space">  </span>textEl.textContent = node.text;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>nodeIdEl.textContent = state.node;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>stepsEl.textContent = state.steps;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>choicesEl.innerHTML = '';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (!node.choices || node.choices.length === 0) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const b = document.createElement('button');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>b.className = 'choice';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>b.textContent = '<span class="s1">🔚</span> Fine — Torna all\'inizio';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>b.onclick = () =&gt; goTo('start', true);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>choicesEl.appendChild(b);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>node.choices.forEach((c) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const btn = document.createElement('button');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.className = 'choice';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.textContent = c.text;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.setAttribute('role','listitem');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.onclick = () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>state.history.push({from: state.node, choice: c.text, to: c.to});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>goTo(c.to);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p1"><span class="Apple-converted-space">    </span>choicesEl.appendChild(btn);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>updateHistoryPanel();</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function goTo(nodeId, reset=false) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (reset) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>state = {node:'start', steps:0, history:[]};</p>
+<p class="p1"><span class="Apple-converted-space">    </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>state.node = nodeId;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>state.steps = state.steps + 1;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if ((NODES[state.node].choices||[]).length === 0) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flash('Hai raggiunto un finale.');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function updateHistoryPanel() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (state.history.length === 0) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>historyPanel.textContent = '(nessuna scelta ancora fatta)';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>historyPanel.innerHTML = state.history.map((h,i)=&gt;`&lt;div&gt;&lt;strong&gt;${i+1}.&lt;/strong&gt; Nodo &lt;em&gt;${h.from}&lt;/em&gt; <span class="s2">→</span> &lt;em&gt;${h.to}&lt;/em&gt; — "&lt;span&gt;${escapeHtml(h.choice)}&lt;/span&gt;"&lt;/div&gt;`).join('');</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function escapeHtml(s){ return s.replaceAll('&amp;','&amp;amp;').replaceAll('&lt;','&amp;lt;').replaceAll('&gt;','&amp;gt;'); }</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById('restart').onclick = ()=&gt; goTo('start', true);</p>
+<p class="p1">document.getElementById('undo').onclick = ()=&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (state.history.length === 0) return flash('Nessuna mossa da annullare.');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const last = state.history.pop();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>state.node = last.from;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>state.steps = Math.max(0, state.steps-1);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>render();</p>
+<p class="p1">};</p>
+<p class="p1">document.getElementById('toggleHistory').onclick = ()=&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>historyPanel.hidden = !historyPanel.hidden;</p>
+<p class="p1">};</p>
+<p class="p1">function flash(msg){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const el = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>el.textContent = msg;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>el.style.position='fixed';el.style.right='18px';el.style.bottom='18px';el.style.background='#111';el.style.color='#fff';el.style.padding='10px 14px';el.style.borderRadius='10px';el.style.opacity='0.96';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.body.appendChild(el);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>setTimeout(()=&gt;el.remove(),1800);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">render();</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
